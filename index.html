@@ -1,0 +1,700 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FinPokras — профессиональная покраска и обработка изделий из дерева в Сертолово (СПб). Грунтовка, покраска, шлифовка, масло для террасной доски. Гарантия 1 год.">
+  <meta name="theme-color" content="#2E5B3A">
+  <title>FinPokras — покраска и защита дерева | Сертолово, Санкт-Петербург</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/img/logo.png" type="image/png">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="FinPokras — на главную">
+        <img src="assets/img/logo.png" alt="FinPokras логотип" class="brand__logo" width="52" height="52">
+        <span class="brand__name">Fin<span class="brand__accent">Pokras</span></span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#about">О нас</a>
+        <a class="nav__link" href="#prices">Цены</a>
+        <a class="nav__link" href="#solutions">Готовые решения</a>
+        <a class="nav__link" href="#process">Как работаем</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" href="tel:+78129889447">
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>8 (812) 988-94-47</span>
+        </a>
+        <a class="btn btn--small btn--outline hide-mobile" href="#order" data-product="Консультация">Заказать звонок</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="hero" aria-label="Главный экран">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/img/hero-brus.jpg" alt="" class="hero__bg-img">
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="eyebrow hero__eyebrow">
+            <span class="eyebrow__line"></span>
+            Мастерская покраски дерева · Сертолово, СПб
+          </p>
+          <h1 class="hero__title">Покраска и защита дерева, <span class="text-accent">которой доверяют</span></h1>
+          <p class="hero__lead">Профессиональная обработка имитации бруса, вагонки, планкена и террасной доски. Работаем по технологиям производителей ЛКМ и даём гарантию 1 год.</p>
+          <div class="hero__bullets">
+            <div class="hero__bullet">
+              <span class="hero__bullet-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Сроки фиксируем в договоре</span>
+            </div>
+            <div class="hero__bullet">
+              <span class="hero__bullet-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Материалы Teknos, Tikkurila, Remmers</span>
+            </div>
+            <div class="hero__bullet">
+              <span class="hero__bullet-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Бесплатная консультация и подбор покрытия</span>
+            </div>
+          </div>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#order" data-product="Расчёт стоимости">Рассчитать стоимость</a>
+            <a class="btn btn--ghost-light" href="#solutions">
+              <span>Смотреть готовые решения</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__card reveal" id="order">
+          <div class="hero__card-top">
+            <p class="hero__card-label">Быстрый расчёт</p>
+            <h2 class="hero__card-title">Узнайте стоимость работ</h2>
+            <p class="hero__card-text">Оставьте номер — менеджер свяжется с вами в течение 10 минут и подскажет оптимальное решение.</p>
+          </div>
+          <form class="form" id="leadForm" novalidate>
+            <label class="field">
+              <span class="field__label">Ваше имя</span>
+              <input class="field__input" type="text" name="name" placeholder="Как к вам обращаться" autocomplete="name" required>
+            </label>
+            <label class="field">
+              <span class="field__label">Номер телефона</span>
+              <input class="field__input" type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+            </label>
+            <label class="field">
+              <span class="field__label">Что нужно обработать <span class="field__optional">(необязательно)</span></span>
+              <select class="field__input field__input--select" name="product" id="productSelect">
+                <option value="Консультация">Подскажите по материалам</option>
+                <option value="Имитация бруса">Имитация бруса</option>
+                <option value="Вагонка штиль">Вагонка штиль</option>
+                <option value="Террасная доска / планкен">Террасная доска / планкен</option>
+                <option value="Другое изделие из дерева">Другое изделие из дерева</option>
+              </select>
+            </label>
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Получить расчёт</span>
+            </button>
+            <p class="form__note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+          <div class="hero__card-alt">
+            <span>или напишите нам:</span>
+            <div class="hero__card-messengers">
+              <a class="messenger-link" href="https://api.whatsapp.com/send?phone=79046327330" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp">
+                <img src="assets/img/wa.png" alt="" width="28" height="28">
+                <span>WhatsApp</span>
+              </a>
+              <a class="messenger-link" href="mailto:zakaz@stk78.ru" aria-label="Написать на почту">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4h16v16H4V4Z" stroke="currentColor" stroke-width="1.6"/><path d="m22 6-10 7L2 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>zakaz@stk78.ru</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="Прокрутить вниз">
+        <span class="hero__scroll-mouse"><span class="hero__scroll-wheel"></span></span>
+        <span>Ниже</span>
+      </a>
+    </section>
+    <!-- Promo ribbon -->
+    <div class="ribbon" aria-label="Акция">
+      <div class="container ribbon__inner">
+        <div class="ribbon__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2 9.5 8.5 3 9.27l5 4.87L6.5 21 12 17.27 17.5 21 16 14.14l5-4.87-6.5-.77L12 2Z" fill="currentColor"/></svg>
+        </div>
+        <p class="ribbon__text"><strong>Акция:</strong> грунтовка + покраска имитации бруса укрывной краской в 2 слоя — <span class="ribbon__price">140 ₽/м²</span></p>
+        <a class="ribbon__link" href="#order" data-product="Акция: покраска имитации бруса 140 руб/м2">Зафиксировать цену</a>
+      </div>
+    </div>
+
+    <!-- About / Advantages -->
+    <section class="section section--soft" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span>Почему мы</p>
+          <h2 class="section__title">Делаем дерево красивым <span class="text-accent">и защищённым</span></h2>
+          <p class="section__lead">Берём на себя подготовку, подбор материалов и окраску — чтобы вы получили готовый результат без лишних хлопот.</p>
+        </div>
+
+        <div class="features">
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <img src="assets/icons/icon-price.svg" alt="" width="32" height="32" loading="lazy">
+            </div>
+            <h3 class="feature-card__title">Выгодная цена</h3>
+            <p class="feature-card__text">Работаем без посредников, поэтому предлагаем лучшее соотношение цены и качества.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <img src="assets/icons/icon-quality.svg" alt="" width="32" height="32" loading="lazy">
+            </div>
+            <h3 class="feature-card__title">Высокое качество</h3>
+            <p class="feature-card__text">Подготовка и окраска выполняются по рекомендациям производителей лакокрасочных материалов.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <img src="assets/icons/icon-consult.svg" alt="" width="32" height="32" loading="lazy">
+            </div>
+            <h3 class="feature-card__title">Бесплатная консультация</h3>
+            <p class="feature-card__text">Поможем выбрать покрытие и технологию под вашу задачу, бюджет и условия эксплуатации.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <img src="assets/icons/icon-time.svg" alt="" width="32" height="32" loading="lazy">
+            </div>
+            <h3 class="feature-card__title">Соблюдение сроков</h3>
+            <p class="feature-card__text">Заранее согласовываем сроки выполнения заказа и придерживаемся договорённостей.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <img src="assets/icons/icon-individual.svg" alt="" width="32" height="32" loading="lazy">
+            </div>
+            <h3 class="feature-card__title">Индивидуальный подход</h3>
+            <p class="feature-card__text">Работаем с любым бюджетом. Подберём решение под ваш проект — от эконом до люкс.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <img src="assets/icons/icon-shield.svg" alt="" width="32" height="32" loading="lazy">
+            </div>
+            <h3 class="feature-card__title">Гарантия 1 год</h3>
+            <p class="feature-card__text">Даём официальную гарантию на выполненные работы. За результат отвечаем.</p>
+          </article>
+        </div>
+
+        <div class="about-stats reveal">
+          <div class="about-stats__item">
+            <span class="about-stats__num">1 год</span>
+            <span class="about-stats__label">гарантия на работы</span>
+          </div>
+          <div class="about-stats__divider" aria-hidden="true"></div>
+          <div class="about-stats__item">
+            <span class="about-stats__num">10 мин</span>
+            <span class="about-stats__label">на обратную связь</span>
+          </div>
+          <div class="about-stats__divider" aria-hidden="true"></div>
+          <div class="about-stats__item">
+            <span class="about-stats__num">8 км</span>
+            <span class="about-stats__label">от КАД, Сертолово</span>
+          </div>
+          <div class="about-stats__divider" aria-hidden="true"></div>
+          <div class="about-stats__item">
+            <span class="about-stats__num">Под ключ</span>
+            <span class="about-stats__label">от подготовки до упаковки</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prices -->
+    <section class="section" id="prices">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span>Прайс</p>
+            <h2 class="section__title">Прозрачные <span class="text-accent">цены</span></h2>
+            <p class="section__lead">Выберите подходящий комплекс или отдельную услугу. Поможем рассчитать итоговую стоимость под ваш объём.</p>
+          </div>
+          <a class="btn btn--outline" href="#order" data-product="Расчёт по прайсу">Получить точный расчёт</a>
+        </div>
+
+        <div class="pricing-layout">
+          <div class="pricing-main reveal">
+            <h3 class="pricing-block__title">Комплексные решения</h3>
+            <div class="price-cards">
+              <article class="price-card">
+                <div class="price-card__top">
+                  <p class="price-card__tag">Эконом</p>
+                  <h4 class="price-card__name">Комплекс 1</h4>
+                  <p class="price-card__desc">Грунтовка, покраска в 2 слоя, обработка смолянистых карманов.</p>
+                </div>
+                <div class="price-card__bottom">
+                  <p class="price-card__price">140 <span>₽/м²</span></p>
+                </div>
+              </article>
+
+              <article class="price-card price-card--featured">
+                <div class="price-card__badge">Популярный выбор</div>
+                <div class="price-card__top">
+                  <p class="price-card__tag">Стандарт</p>
+                  <h4 class="price-card__name">Комплекс 2</h4>
+                  <p class="price-card__desc">Грунтовка, покраска в 2 слоя, упаковка, промежуточная обработка смолянистых карманов.</p>
+                </div>
+                <div class="price-card__bottom">
+                  <p class="price-card__price">180 <span>₽/м²</span></p>
+                </div>
+              </article>
+
+              <article class="price-card">
+                <div class="price-card__top">
+                  <p class="price-card__tag">Люкс</p>
+                  <h4 class="price-card__name">Комплекс 3</h4>
+                  <p class="price-card__desc">Предварительная и промежуточная шлифовка, грунтовка, покраска в 2 слоя, упаковка, обработка смолянистых карманов.</p>
+                </div>
+                <div class="price-card__bottom">
+                  <p class="price-card__price">240 <span>₽/м²</span></p>
+                </div>
+              </article>
+            </div>
+
+            <div class="price-note-card">
+              <div class="price-note-card__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z" stroke="currentColor" stroke-width="1.8"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <p class="price-note-card__title">Работаем с материалами премиальных брендов</p>
+                <p class="price-note-card__text">Teknos, Tikkurila, Remmers, Renner, Biofa и другие. Подбираем систему покрытия под условия эксплуатации.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pricing-side reveal">
+            <h3 class="pricing-block__title">Отдельные работы</h3>
+            <ul class="price-list">
+              <li class="price-list__item"><span class="price-list__name">Лессирующая краска, воск</span><span class="price-list__val">+40 ₽/м²</span></li>
+              <li class="price-list__item"><span class="price-list__name">Грунтовка + покраска в 2 слоя (укрывная)</span><span class="price-list__val">140 ₽/м²</span></li>
+              <li class="price-list__item"><span class="price-list__name">Грунтовка + покраска в 2 слоя (лессирующая)</span><span class="price-list__val">180 ₽/м²</span></li>
+              <li class="price-list__item"><span class="price-list__name">Покраска лаком (1 слой)</span><span class="price-list__val">60 ₽/м²</span></li>
+              <li class="price-list__item"><span class="price-list__name">Покраска террасной доски / планкена маслом (2 слоя)</span><span class="price-list__val">180 ₽/м²</span></li>
+              <li class="price-list__item"><span class="price-list__name">Предварительная и промежуточная шлифовка</span><span class="price-list__val">110 ₽/м²</span></li>
+              <li class="price-list__item"><span class="price-list__name">Упаковка окрашенных изделий</span><span class="price-list__val">20 ₽/м²</span></li>
+              <li class="price-list__item"><span class="price-list__name">Грунт / антисептик на вторую сторону (1 слой)</span><span class="price-list__val">40 ₽/м²</span></li>
+              <li class="price-list__item"><span class="price-list__name">Нестандартная окраска</span><span class="price-list__val price-list__val--muted">договорная</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pricing-layout pricing-layout--bottom">
+          <div class="pricing-side pricing-side--wide reveal">
+            <h3 class="pricing-block__title">Комплексы с материалами</h3>
+            <ul class="price-list price-list--cards">
+              <li class="price-list__item">
+                <span class="price-list__name"><strong>Комплекс «Люкс»</strong> с укрывной или лессирующей краской Teknos <small>обработка смолянистых карманов, предварительная шлифовка, грунтовка, межслойная шлифовка, 2 слоя краски и упаковка</small></span>
+                <span class="price-list__val">490 ₽/м²</span>
+              </li>
+              <li class="price-list__item">
+                <span class="price-list__name"><strong>Комплекс «Эконом»</strong> с укрывной или лессирующей краской Teknos <small>обработка смолянистых карманов, грунтовка, 2 слоя краски и упаковка</small></span>
+                <span class="price-list__val">390 ₽/м²</span>
+              </li>
+              <li class="price-list__item">
+                <span class="price-list__name"><strong>Комплекс покрытие маслом</strong> Remmers <small>обработка смолянистых карманов, нанесение масла в 2 слоя губкой, упаковка</small></span>
+                <span class="price-list__val">200 ₽/м²</span>
+              </li>
+            </ul>
+          </div>
+          <div class="pricing-cta reveal">
+            <p class="pricing-cta__label">Нужна помощь с выбором?</p>
+            <h3 class="pricing-cta__title">Подберём покрытие под вашу задачу</h3>
+            <p class="pricing-cta__text">Расскажите, где будет использоваться материал (фасад, интерьер, терраса) — и мы предложим оптимальную систему обработки.</p>
+            <a class="btn btn--primary" href="#order" data-product="Подбор покрытия">Получить консультацию</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Solutions / Products -->
+    <section class="section section--soft" id="solutions">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span>Готовые решения</p>
+          <h2 class="section__title">Популярные позиции <span class="text-accent">с обработкой</span></h2>
+          <p class="section__lead">Материал уже подготовлен, окрашен и упакован. Остаётся только смонтировать.</p>
+        </div>
+
+        <div class="products">
+          <article class="product-card reveal">
+            <div class="product-card__media">
+              <img src="assets/img/product-brus.jpg" alt="Окрашенная имитация бруса" class="product-card__img" loading="lazy">
+              <span class="product-card__badge">Хит</span>
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__category">Имитация бруса</p>
+              <h3 class="product-card__title">Имитация бруса, окрашенная лессирующей / укрывной краской</h3>
+              <ul class="product-card__specs">
+                <li>Имитация бруса 20×146×6000, сорт АВ, Карельский профиль</li>
+                <li>Грунтовка лицевой стороны</li>
+                <li>Нанесение 2-х слоёв краски</li>
+                <li>Система красок TEKNOS (лессирующая / укрывная)</li>
+                <li>Упаковка, разгрузка и погрузка на производстве</li>
+              </ul>
+              <div class="product-card__footer">
+                <div class="product-card__price-wrap">
+                  <span class="product-card__price">1 150 ₽</span>
+                  <span class="product-card__unit">за шт.</span>
+                </div>
+                <button type="button" class="btn btn--primary btn--small js-order" data-product="Имитация бруса окрашенная (1 150 ₽/шт)">Узнать стоимость</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__media">
+              <img src="assets/img/product-vagonka.jpg" alt="Окрашенная вагонка штиль" class="product-card__img" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__category">Вагонка</p>
+              <h3 class="product-card__title">Вагонка штиль, окрашенная лессирующей / укрывной краской</h3>
+              <ul class="product-card__specs">
+                <li>Вагонка штиль 13×96×6000, сорт АВ</li>
+                <li>Грунтовка лицевой стороны</li>
+                <li>Нанесение 2-х слоёв краски</li>
+                <li>Система красок TEKNOS (лессирующая / укрывная)</li>
+                <li>Упаковка, разгрузка и погрузка на производстве</li>
+              </ul>
+              <div class="product-card__footer">
+                <div class="product-card__price-wrap">
+                  <span class="product-card__price">700 ₽</span>
+                  <span class="product-card__unit">за шт.</span>
+                </div>
+                <button type="button" class="btn btn--primary btn--small js-order" data-product="Вагонка штиль окрашенная (700 ₽/шт)">Узнать стоимость</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__media">
+              <img src="assets/img/product-terras.jpg" alt="Террасная доска обработанная маслом" class="product-card__img" loading="lazy">
+              <span class="product-card__badge product-card__badge--warm">Для улицы</span>
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__category">Террасная доска</p>
+              <h3 class="product-card__title">Террасная доска, обработанная защитным маслом</h3>
+              <ul class="product-card__specs">
+                <li>Террасная доска, Вельвет, хвоя, 36×140×4000, сорт АВ</li>
+                <li>Нанесение 1-го слоя масла с 4-х сторон</li>
+                <li>Нанесение 2-го слоя масла с 3-х сторон</li>
+                <li>Масло TIKKURILA, производство Финляндия</li>
+                <li>Упаковка, разгрузка и погрузка на производстве</li>
+              </ul>
+              <div class="product-card__footer">
+                <div class="product-card__price-wrap">
+                  <span class="product-card__price">950 ₽</span>
+                  <span class="product-card__unit">за шт.</span>
+                </div>
+                <button type="button" class="btn btn--primary btn--small js-order" data-product="Террасная доска обработанная маслом (950 ₽/шт)">Узнать стоимость</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="extra-solution reveal">
+          <div class="extra-solution__media">
+            <img src="assets/img/product-planed.jpg" alt="Строганая доска" class="extra-solution__img" loading="lazy">
+          </div>
+          <div class="extra-solution__content">
+            <p class="eyebrow"><span class="eyebrow__line"></span>Также в наличии</p>
+            <h3 class="extra-solution__title">Строганая доска и другие пиломатериалы</h3>
+            <p class="extra-solution__text">Подберём и обработаем пиломатериал под ваш проект: фасад, интерьер, терраса, забор или беседка. Подскажем оптимальный вид защиты и цвет.</p>
+            <div class="extra-solution__tags">
+              <span class="tag">Планкен</span>
+              <span class="tag">Строганая доска</span>
+              <span class="tag">Имитация бруса</span>
+              <span class="tag">Вагонка</span>
+            </div>
+            <a class="btn btn--outline" href="#order" data-product="Строганая доска / другой пиломатериал">Уточнить наличие</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span>Как мы работаем<span class="eyebrow__line"></span></p>
+          <h2 class="section__title">Понятный процесс <span class="text-accent">от заявки до результата</span></h2>
+          <p class="section__lead">Без лишних шагов — вы знаете, что происходит на каждом этапе.</p>
+        </div>
+
+        <div class="process">
+          <div class="process__line" aria-hidden="true"></div>
+          <article class="process-step reveal">
+            <div class="process-step__icon">
+              <img src="assets/icons/icon-step1.svg" alt="" width="30" height="30" loading="lazy">
+              <span class="process-step__num">01</span>
+            </div>
+            <h3 class="process-step__title">Заявка</h3>
+            <p class="process-step__text">Оставляете заявку на сайте или пишете нам в мессенджер.</p>
+          </article>
+          <article class="process-step reveal">
+            <div class="process-step__icon">
+              <img src="assets/icons/icon-step2.svg" alt="" width="30" height="30" loading="lazy">
+              <span class="process-step__num">02</span>
+            </div>
+            <h3 class="process-step__title">Консультация</h3>
+            <p class="process-step__text">Менеджер уточняет детали, консультирует и помогает с выбором.</p>
+          </article>
+          <article class="process-step reveal">
+            <div class="process-step__icon">
+              <img src="assets/icons/icon-step3.svg" alt="" width="30" height="30" loading="lazy">
+              <span class="process-step__num">03</span>
+            </div>
+            <h3 class="process-step__title">Договор и материал</h3>
+            <p class="process-step__text">Подписываем договор, принимаем и завозим материал.</p>
+          </article>
+          <article class="process-step reveal">
+            <div class="process-step__icon">
+              <img src="assets/icons/icon-step4.svg" alt="" width="30" height="30" loading="lazy">
+              <span class="process-step__num">04</span>
+            </div>
+            <h3 class="process-step__title">Выполнение работ</h3>
+            <p class="process-step__text">Готовим, шлифуем, грунтуем и красим по согласованной технологии.</p>
+          </article>
+          <article class="process-step reveal">
+            <div class="process-step__icon">
+              <img src="assets/icons/icon-step5.svg" alt="" width="30" height="30" loading="lazy">
+              <span class="process-step__num">05</span>
+            </div>
+            <h3 class="process-step__title">Готовый результат</h3>
+            <p class="process-step__text">Вы принимаете работу, оплачиваете и получаете гарантию.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Partners -->
+    <section class="section section--soft section--compact">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span>Материалы</p>
+            <h2 class="section__title">Работаем с проверенными <span class="text-accent">брендами</span></h2>
+          </div>
+          <p class="section__lead section__lead--side">Подбираем систему покрытия под задачу: интерьер, фасад, терраса или влажные помещения.</p>
+        </div>
+        <div class="partners reveal">
+          <div class="partner-logo"><img src="assets/img/partner-teknos.jpeg" alt="Teknos" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/img/partner-tikkurila.png" alt="Tikkurila" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/img/partner-remmers.png" alt="Remmers" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/img/partner-renner.jpeg" alt="Renner" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/img/partner-biofa.jpeg" alt="Biofa" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/img/partner-sen.jpg" alt="SENEZH" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/img/partner-farbitex.jpeg" alt="Farbitex" loading="lazy"></div>
+          <div class="partner-logo"><img src="assets/img/partner-7.jpeg" alt="Партнёр" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span>Документы</p>
+            <h2 class="section__title">Сертификаты и <span class="text-accent">лицензии</span></h2>
+            <p class="section__lead">Работаем официально и используем сертифицированные материалы.</p>
+          </div>
+        </div>
+        <div class="certs reveal">
+          <button type="button" class="cert-card js-lightbox" data-src="assets/img/cert1.png" aria-label="Открыть сертификат 1">
+            <img src="assets/img/cert1.png" alt="Сертификат 1" loading="lazy">
+          </button>
+          <button type="button" class="cert-card js-lightbox" data-src="assets/img/cert2.png" aria-label="Открыть сертификат 2">
+            <img src="assets/img/cert2.png" alt="Сертификат 2" loading="lazy">
+          </button>
+          <button type="button" class="cert-card js-lightbox" data-src="assets/img/cert3.png" aria-label="Открыть сертификат 3">
+            <img src="assets/img/cert3.png" alt="Сертификат 3" loading="lazy">
+          </button>
+          <button type="button" class="cert-card js-lightbox" data-src="assets/img/cert4.png" aria-label="Открыть сертификат 4">
+            <img src="assets/img/cert4.png" alt="Сертификат 4" loading="lazy">
+          </button>
+          <button type="button" class="cert-card js-lightbox" data-src="assets/img/cert5.png" aria-label="Открыть сертификат 5">
+            <img src="assets/img/cert5.png" alt="Сертификат 5" loading="lazy">
+          </button>
+          <button type="button" class="cert-card js-lightbox" data-src="assets/img/cert6.png" aria-label="Открыть сертификат 6">
+            <img src="assets/img/cert6.png" alt="Сертификат 6" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts / CTA -->
+    <section class="section section--dark" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__main reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span>Контакты</p>
+          <h2 class="section__title">Обсудим ваш <span class="text-accent">проект</span></h2>
+          <p class="section__lead">Позвоните, напишите в WhatsApp или оставьте заявку — подскажем по материалам, срокам и стоимости.</p>
+
+          <div class="contacts__list">
+            <a class="contact-item" href="tel:+78129889447">
+              <span class="contact-item__icon">
+                <img src="assets/icons/icon-phone.svg" alt="" width="24" height="24" loading="lazy">
+              </span>
+              <span class="contact-item__body">
+                <span class="contact-item__label">Телефон</span>
+                <span class="contact-item__value">8 (812) 988-94-47</span>
+              </span>
+            </a>
+            <a class="contact-item" href="mailto:zakaz@stk78.ru">
+              <span class="contact-item__icon">
+                <img src="assets/icons/icon-mail.svg" alt="" width="24" height="24" loading="lazy">
+              </span>
+              <span class="contact-item__body">
+                <span class="contact-item__label">Почта</span>
+                <span class="contact-item__value">zakaz@stk78.ru<br><span class="contact-item__muted">finpokras@mail.ru</span></span>
+              </span>
+            </a>
+            <div class="contact-item">
+              <span class="contact-item__icon">
+                <img src="assets/icons/icon-geo.svg" alt="" width="24" height="24" loading="lazy">
+              </span>
+              <span class="contact-item__body">
+                <span class="contact-item__label">Адрес</span>
+                <span class="contact-item__value">СПб, Сертолово, ул. Заречная, 22<br><span class="contact-item__muted">(Юбилейная ул. 12 А, 8 км от КАД)</span></span>
+              </span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <span class="contact-item__body">
+                <span class="contact-item__label">График</span>
+                <span class="contact-item__value">Пн–Пт: 10:00 — 19:00</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="contacts__socials">
+            <a class="social-btn" href="https://api.whatsapp.com/send?phone=79046327330" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <img src="assets/img/wa.png" alt="WhatsApp" width="26" height="26">
+            </a>
+            <a class="social-btn" href="https://www.instagram.com/finpokras/?utm_medium=copy_link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <img src="assets/img/ig.png" alt="Instagram" width="26" height="26">
+            </a>
+          </div>
+        </div>
+
+        <div class="contacts__form-wrap reveal">
+          <form class="form form--dark" id="contactForm" novalidate>
+            <h3 class="form__title">Оставить заявку</h3>
+            <p class="form__subtitle">Ответим в течение 10 минут в рабочее время.</p>
+            <label class="field">
+              <span class="field__label">Ваше имя</span>
+              <input class="field__input" type="text" name="name" placeholder="Имя" autocomplete="name" required>
+            </label>
+            <label class="field">
+              <span class="field__label">Номер телефона</span>
+              <input class="field__input" type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+            </label>
+            <label class="field">
+              <span class="field__label">Комментарий <span class="field__optional">(необязательно)</span></span>
+              <textarea class="field__input field__input--area" name="message" rows="3" placeholder="Например: имитация бруса 40 м², нужна лессирующая краска"></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+            <p class="form__note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+            <p class="form__status" id="contactFormStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#top">
+          <img src="assets/img/logo.png" alt="FinPokras" class="brand__logo" width="44" height="44" loading="lazy">
+          <span class="brand__name">Fin<span class="brand__accent">Pokras</span></span>
+        </a>
+        <p class="footer__desc">Профессиональная покраска и защита изделий из дерева. Сертолово, Санкт-Петербург.</p>
+      </div>
+      <div class="footer__nav">
+        <p class="footer__heading">Навигация</p>
+        <ul class="footer__links">
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#prices">Цены</a></li>
+          <li><a href="#solutions">Готовые решения</a></li>
+          <li><a href="#process">Как работаем</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer__contacts">
+        <p class="footer__heading">Контакты</p>
+        <ul class="footer__links">
+          <li><a href="tel:+78129889447">8 (812) 988-94-47</a></li>
+          <li><a href="mailto:zakaz@stk78.ru">zakaz@stk78.ru</a></li>
+          <li><a href="mailto:finpokras@mail.ru">finpokras@mail.ru</a></li>
+          <li><span class="footer__muted">Сертолово, ул. Заречная, 22 (Юбилейная ул. 12 А)</span></li>
+          <li><span class="footer__muted">Пн–Пт: 10:00 — 19:00</span></li>
+        </ul>
+      </div>
+      <div class="footer__cta">
+        <p class="footer__heading">Остались вопросы?</p>
+        <p class="footer__muted">Поможем подобрать покрытие и рассчитаем стоимость.</p>
+        <a class="btn btn--primary btn--small" href="#order" data-product="Консультация (футер)">Заказать звонок</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p class="footer__copy">© FinPokras, 2026. Все права защищены.</p>
+      <p class="footer__legal">Информация на сайте носит ознакомительный характер и не является публичной офертой.</p>
+    </div>
+  </footer>
+
+  <!-- Floating actions -->
+  <div class="float-actions" aria-label="Быстрые контакты">
+    <a class="float-actions__btn float-actions__btn--wa" href="https://api.whatsapp.com/send?phone=79046327330" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp" title="WhatsApp">
+      <img src="assets/img/wa.png" alt="" width="28" height="28">
+    </a>
+    <a class="float-actions__btn float-actions__btn--phone" href="tel:+78129889447" aria-label="Позвонить" title="Позвонить">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z" stroke="currentColor" stroke-width="1.8"/></svg>
+    </a>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Просмотр изображения">
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Закрыть">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="Сертификат">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
